@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.19.1](https://github.com/koki-develop/ghasec/compare/v0.19.0...v0.19.1) (2026-12-14)
+
+
+### Patches
+
+* **deps:** update module github.com/santhosh-tekuri/jsonschema/v6 to v6.0.3 ([#91](https://github.com/koki-develop/ghasec/issues/91)) ([796d498](https://github.com/koki-develop/ghasec/commit/796d4983ebf334094276be1ea1c5c41b1446a073))
+
 ## [0.19.0](https://github.com/koki-develop/ghasec/compare/v0.18.1...v0.19.0) (2026-11-28)
 
 
